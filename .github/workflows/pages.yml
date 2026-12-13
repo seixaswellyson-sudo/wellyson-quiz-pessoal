@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/pages.yml
-      - 2-painel-cenas-v2.zip
+      - 1-painel-pratica-teclas.zip
   workflow_dispatch:
 permissions: {}
 concurrency:
@@ -25,8 +25,8 @@ jobs:
           package-manager-cache: false
       - name: Verify and extract approved source
         run: |
-          printf '%s\n' 'c616351918739d6526adbb8205132cea1908ba80560654787ab48195cac688ca  2-painel-cenas-v2.zip' | sha256sum -c -
-          unzip -q 2-painel-cenas-v2.zip -d site
+          printf '%s\n' '8403d78bc3c6921b0016f0858db6878544a0fafabe52b89a46d0c5eaa1ff47c8  1-painel-pratica-teclas.zip' | sha256sum -c -
+          unzip -q 1-painel-pratica-teclas.zip -d site
       - name: Build static site
         working-directory: site
         run: |
