@@ -25,7 +25,7 @@ jobs:
           package-manager-cache: false
       - name: Verify and extract approved source
         run: |
-          printf '%s\n' 'e6f06e6746ee8011719ac7e95434b39040a481595890bd852e64ad733fa77728  1-painel-pratica-teclas.zip' | sha256sum -c -
+          printf '%s\n' '1a7ae813c588b7d55a99c762a2afe4e6f706f2295e494b6a51ac11d1f3842d3a  1-painel-pratica-teclas.zip' | sha256sum -c -
           unzip -q 1-painel-pratica-teclas.zip -d site
       - name: Build static site
         working-directory: site
